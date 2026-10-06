@@ -1,3 +1,9 @@
+---
+name: shaping-skills
+description: "Meta-package: shaping and breadboarding skills for Shape Up methodology. Not a skill itself."
+disable-model-invocation: true
+---
+
 # Shaping Skills
 
 NOTE: THESE ARE OBSOLETE! I experimented with these skills back when Opus 4.6 was a frontier model. I haven't used this skills since then.
